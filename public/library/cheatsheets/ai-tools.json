@@ -1,0 +1,1778 @@
+[
+{
+"name": "ActiveCampaign",
+"desc": "The No.1 Automation Platform.",
+"url": "https://activecampaign.com/",
+"cat": "Marketing & SEO"
+},
+{
+"name": "AdCreative.ai",
+"desc": "With AI-powered creatives created in only a few seconds, AdCreative.ai enhances your marketing potential.",
+"url": "https://adcreative.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Adobe Firefly",
+"desc": "Adobe broke into the generative game in a huge way. Of course it has text to image, but also so much more.",
+"url": "https://firefly.adobe.com",
+"cat": "Images & art"
+},
+{
+"name": "Adobe Podcast",
+"desc": "AI-powered audio recording and editing, all on the web.",
+"url": "https://podcast.adobe.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Ai Lawyer",
+"desc": "ChatGPT-powered legal assistant to help with decision-making.",
+"url": "https://ailawyer.pro",
+"cat": "Business & careers"
+},
+{
+"name": "AI Story Generator",
+"desc": "AI-powered story generator for creating short stories on any topic",
+"url": "https://aistorygenerator.org",
+"cat": "Writing"
+},
+{
+"name": "AI-Writer",
+"desc": "Generates articles from a headline using AI.",
+"url": "https://ai-writer.com",
+"cat": "Writing"
+},
+{
+"name": "AI. Image Enlarger",
+"desc": "Enlarge and upscale your images without losing quality.",
+"url": "https://imglarger.com",
+"cat": "Images & art"
+},
+{
+"name": "Aidaptive",
+"desc": "Predictive personalization engines for eCommerce and Hospitality.",
+"url": "https://aidaptive.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "AISEO",
+"desc": "Best AI Writing and Grammar Tool.",
+"url": "https://aiseo.ai",
+"cat": "Writing"
+},
+{
+"name": "Alan",
+"desc": "Helps you add an AI voice assistant to your applications.",
+"url": "https://alan.app",
+"cat": "Code & no-code"
+},
+{
+"name": "Andi",
+"desc": "Andi is a generative AI-powered search engine that provides direct answers instead of just links.",
+"url": "https://andisearch.com",
+"cat": "Research & learning"
+},
+{
+"name": "Anyword",
+"desc": "Get more conversions and sales with Anyword. Anyword’s powerful predictive analytics tell you what works before you go live.",
+"url": "https://anyword.com",
+"cat": "Writing"
+},
+{
+"name": "Arsturn",
+"desc": "Generate a ChatGPT for your website In 1 minute.",
+"url": "https://arsturn.com",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Asknow",
+"desc": "Ask popular people anything and the AI will generate a response in their style.",
+"url": "https://asknow.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "AskThee?",
+"desc": "Ask big thinkers like Aristotle and Einstein anything you want.",
+"url": "https://askthee.vercel.app",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Askyourpdf",
+"desc": "An AI Chatbot that helps you interact with any PDF document.",
+"url": "https://askyourpdf.com",
+"cat": "Research & learning"
+},
+{
+"name": "AssemblyAI",
+"desc": "Transcribe and understand audio with AI models: ASR, NLP, Speech-to-Text.",
+"url": "https://assemblyai.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Astria",
+"desc": "Tailor-made AI Image generation.",
+"url": "https://astria.ai",
+"cat": "Images & art"
+},
+{
+"name": "Audioread",
+"desc": "Listen to articles, PDFs, emails, YouTube in your podcast player.",
+"url": "https://audioread.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Audiostrip",
+"desc": "Near Perfect Instrumental and Vocal Isolation for Free!",
+"url": "https://audiostrip.co.uk",
+"cat": "Audio & voice"
+},
+{
+"name": "Audyo",
+"desc": "Create audio like writing a doc.",
+"url": "https://audyo.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Auto-GPT",
+"desc": "Imagine you could automate ChatGPT so that it could self-prompt until it reaches the goals you set.",
+"url": "https://auto-gpt.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "AutoGPT",
+"desc": "Autonomous AI agent that completes tasks for you.",
+"url": "https://autogpt.thesamur.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Base64",
+"desc": "Extract text, data, photos, & more from all types of docs using AI.",
+"url": "https://base64.ai",
+"cat": "Productivity"
+},
+{
+"name": "Bearly",
+"desc": "Drop in research papers, pdfs, articles, word docs and more to get a thorough summary of the content.",
+"url": "https://bearly.ai",
+"cat": "Research & learning"
+},
+{
+"name": "BeatBot",
+"desc": "AI song maker.",
+"url": "https://beatbot.fm",
+"cat": "Audio & voice"
+},
+{
+"name": "Beatoven",
+"desc": "Beatoven.ai uses advanced AI music generation techniques to compose unique mood-based music to suit every part of your video or podcast.",
+"url": "https://beatoven.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Beautiful AI",
+"desc": "Generative AI presentation app for the workplace.",
+"url": "https://beautiful.ai",
+"cat": "Design & slides"
+},
+{
+"name": "Beepbooply",
+"desc": "Generate text to speech with an AI voice generator. Choose from over 900+ voices and create audio content with a click.",
+"url": "https://www/beepbooply.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Begin AI",
+"desc": "Deliver customised sales messaging in seconds using AI.",
+"url": "https://begin.ai",
+"cat": "Sales & support"
+},
+{
+"name": "Bertha",
+"desc": "To enthrall your audience and boost conversion rates, use Bertha’s captivating marketing text production skills.",
+"url": "https://bertha.ai",
+"cat": "Writing"
+},
+{
+"name": "BHuman",
+"desc": "Clone your face and voice to generate personalized videos for you.",
+"url": "https://bhuman.ai",
+"cat": "Video"
+},
+{
+"name": "Bing Image Creator",
+"desc": "Microsoft released image generation to creative mode. It has all the power of OpenAI’s amazing DALL•E.",
+"url": "https://bing.com/create",
+"cat": "Images & art"
+},
+{
+"name": "Blend",
+"desc": "Create professional product visuals in seconds.",
+"url": "https://blendow.com",
+"cat": "Images & art"
+},
+{
+"name": "BoloForms",
+"desc": "The AI Tool That Turns English Into Excel Formulas In Seconds.",
+"url": "https://boloforms.com/sheetgod",
+"cat": "Productivity"
+},
+{
+"name": "Botowski",
+"desc": "Botowski is your new personal AI copywriter.",
+"url": "https://botowski.com",
+"cat": "Writing"
+},
+{
+"name": "Botsheets",
+"desc": "Turn chats into spreadsheets automatically with AI.",
+"url": "https://botsheets.com",
+"cat": "Productivity"
+},
+{
+"name": "Brandbastion",
+"desc": "Easily monitor and manage all your social media conversations.",
+"url": "https://brandbastion.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Browse AI",
+"desc": "This Lets you scrape any website within 2 minutes.",
+"url": "https://browse.ai",
+"cat": "Productivity"
+},
+{
+"name": "Btify",
+"desc": "Create digital humans for engaging conversations.",
+"url": "https://botif.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Buzzey",
+"desc": "No-code platform turns your idea into a Figma design and a working app.",
+"url": "https://buzzycompany.com",
+"cat": "Code & no-code"
+},
+{
+"name": "CaffeinatedCX",
+"desc": "Solve customer tickets 10x faster with AI. Caffeinated CX is the AI autofill tool that helps your cx team solve support tickets 10x faster.",
+"url": "https://caffeinatedcx.com",
+"cat": "Sales & support"
+},
+{
+"name": "Caspa AI",
+"desc": "Create & edit AI images for your brand.",
+"url": "https://caspa.ai",
+"cat": "Images & art"
+},
+{
+"name": "Castmagic",
+"desc": "Turn audio and video into show notes, posts and more.",
+"url": "https://castmagic.io",
+"cat": "Audio & voice"
+},
+{
+"name": "Chat Thing",
+"desc": "Turn any notion workspace into an AI Chatbot.",
+"url": "https://chatthing.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "ChatABC",
+"desc": "ChatGPT for Teams.",
+"url": "https://chatabc.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Chatbase",
+"desc": "Build an AI chatbot trained on your data.",
+"url": "https://chatbase.co",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Chatfuel",
+"desc": "AI-powered chatbot platform: elevate customer support and sales.",
+"url": "https://chatguel.com",
+"cat": "Sales & support"
+},
+{
+"name": "ChatGPT (OpenAI)",
+"desc": "ChatGPT is a Chatbot that takes instructions from you and provides a detailed response.",
+"url": "https://chatgpt.com",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "ChatPDF",
+"desc": "Unlock a wealth of knowledge with ChatPDF.",
+"url": "https://chatpdf.com",
+"cat": "Research & learning"
+},
+{
+"name": "ChefGPT",
+"desc": "AI-Powered digital chef that makes meal ideas easy.",
+"url": "https://chefgpt.xyz",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Claude (Anthropic)",
+"desc": "Claude is a next-generation AI assistant based on Anthropic's research into training helpful, honest, and harmless AI systems.",
+"url": "https://claude.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Cleanup Pictures",
+"desc": "Remove any unwanted object, defect, people or text from your pictures in seconds.",
+"url": "https://cleanup.pictures",
+"cat": "Images & art"
+},
+{
+"name": "Cleanvoice",
+"desc": "Cleanvoice is an artificial intelligence which removes filler sounds, stuttering and mouth sounds from your podcast or audio recording.",
+"url": "https://cleanvoice.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Clio",
+"desc": "Stable Diffusion Image Generator with 1000+ Artistic Styles.",
+"url": "https://clio.so/maker",
+"cat": "Images & art"
+},
+{
+"name": "Clipdrop",
+"desc": "Remove background online in 1 click.",
+"url": "https://clipdrop.co/remove-background",
+"cat": "Images & art"
+},
+{
+"name": "Codeium",
+"desc": "AI-powered code acceleration toolkit to code smarter, not harder.",
+"url": "https://codeium.com",
+"cat": "Code & no-code"
+},
+{
+"name": "Cody",
+"desc": "The magic of ChatGPT but trained on your business.",
+"url": "https://meetcody.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Cohesive",
+"desc": "Create magical content with the most powerful AI editor.",
+"url": "https://cohesive.so",
+"cat": "Writing"
+},
+{
+"name": "Commentreply",
+"desc": "Generate thousands of YouTube comments in seconds.",
+"url": "https://commentreply.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "ContentForge",
+"desc": "Contentforge will make all your text content for anything in just one click. Create texts for websites, blog, ad copy, emails, social media, and more.",
+"url": "https://contentforge.ai",
+"cat": "Writing"
+},
+{
+"name": "Contents",
+"desc": "Contents is the Generative AI platform to create impactful content built for performance.",
+"url": "https://contents.com",
+"cat": "Writing"
+},
+{
+"name": "ContentStudio",
+"desc": "Streamline your social media management with ContentStudio.io. Say goodbye to cluttered and confusing social media tools, and hello to a simple yet powerful all-n-one solution for agencies, brands, and marketers.",
+"url": "https://contentstudio.io",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Contlo",
+"desc": "It helps D2C companies and e-commerce stores to automate tailored experiences, improve retention, and make more money.",
+"url": "https://contlo.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Copy AI",
+"desc": "Generate copywriting material for your sales and marketing needs.",
+"url": "https://copy.ai",
+"cat": "Writing"
+},
+{
+"name": "CopyGenius",
+"desc": "Copygenius uses artificial intelligence to write texts for websites, ad copy, blogs, descriptions, and anything you need copywriting for.",
+"url": "https://copygenius.io",
+"cat": "Writing"
+},
+{
+"name": "Copymatic",
+"desc": "Generate articles and blog posts with AI in seconds.",
+"url": "https://copymatic.ai",
+"cat": "Writing"
+},
+{
+"name": "CopyMonkey",
+"desc": "CopyMonkey generates and optimizes Amazon listings in seconds. AI helps place all of the important keywords in your Amazon listing to get you ranking organically on the first page.",
+"url": "https://copymonkey.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Copysmith",
+"desc": "Copysmith’s AI content generator makes product description writing fast, easy and fun.",
+"url": "https://copysmith.ai",
+"cat": "Writing"
+},
+{
+"name": "Crowdo",
+"desc": "Keyword Research and Site Audit Tool.",
+"url": "https://crowdo.net",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Cutout Pro",
+"desc": "Leverage the power of artificial intelligence and computer vision to get a wide range of products including image background editing and video editing.",
+"url": "https://cutout.pro",
+"cat": "Images & art"
+},
+{
+"name": "Cyte",
+"desc": "Cyte is a visual and searchable knowledge base that helps you manage your screen time.",
+"url": "https://cyte.io",
+"cat": "Productivity"
+},
+{
+"name": "D-ID",
+"desc": "To create digital avatars giving you an immense human-like experience.",
+"url": "https://d-id.com",
+"cat": "Video"
+},
+{
+"name": "DALL-E 3",
+"desc": "DALL-E 3 creates realistic images and art from a text description.",
+"url": "https://opwnai.com/dall-e-3",
+"cat": "Images & art"
+},
+{
+"name": "Decktopus",
+"desc": "Create compelling slides for your presentations with AI.",
+"url": "https://decktopus.com",
+"cat": "Design & slides"
+},
+{
+"name": "DeepBrain",
+"desc": "Create AI-generated videos using basic text instantly.",
+"url": "https://deepbrain.io",
+"cat": "Video"
+},
+{
+"name": "Deepgram",
+"desc": "Deepgram is a speech-to-text API that provides unmatched accuracy, lightning-fast speed, and enterprise-scale capabilities.",
+"url": "https://deepgram.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Delv",
+"desc": "Helps you learn faster by retrieving summarised data from any text file.",
+"url": "https://delv.ai",
+"cat": "Research & learning"
+},
+{
+"name": "Descript",
+"desc": "Create a text-to-speech model of your voice; try a live demo.",
+"url": "https://descript.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Designer",
+"desc": "Create amazing designs and images with lightning.",
+"url": "https://designer.microsoft.com",
+"cat": "Design & slides"
+},
+{
+"name": "DocGPT",
+"desc": "Convert Document to Chat.",
+"url": "https://thedocgpt.com",
+"cat": "Research & learning"
+},
+{
+"name": "Document Pro",
+"desc": "With DocumentPro, extracting invoices from PDFs and images to Excel has always been challenging.",
+"url": "https://documentpro.ai",
+"cat": "Productivity"
+},
+{
+"name": "Dream Interpreter",
+"desc": "Dream interpreter using GPT-3.",
+"url": "https://dreaminterpreter.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Dreamer",
+"desc": "SlashDreamer generates images with Notion. It adds a new command /dream which allows you to write your prompt. The generated images will be generated directly below.",
+"url": "https://slashdreamer.com",
+"cat": "Images & art"
+},
+{
+"name": "Dumloop",
+"desc": "Generate Drum Loops with AI Technology.",
+"url": "https://drumloopai.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Durable",
+"desc": "Make amazing websites in 30 seconds from scratch.",
+"url": "https://durable.co",
+"cat": "Code & no-code"
+},
+{
+"name": "Easy-Peasy",
+"desc": "AI copywriting tools to help you tell your story in the most engaging way.",
+"url": "https://easy-peasy.ai",
+"cat": "Writing"
+},
+{
+"name": "Echowin",
+"desc": "Echowin takes multiple calls at a time, lets you see call transcripts in real time and personalizes every response for your customers.",
+"url": "https://echo.win",
+"cat": "Sales & support"
+},
+{
+"name": "Editanything",
+"desc": "AI-powered image editing tool with user-friendly interface and cloud-based processing.",
+"url": "https://editanything.ai",
+"cat": "Images & art"
+},
+{
+"name": "Eightify",
+"desc": "Eightify summarises youtube videos. All you do is provide a link.",
+"url": "https://eightify.app",
+"cat": "Research & learning"
+},
+{
+"name": "ElevenLabs",
+"desc": "The most realistic and versatile AI speech software, ever. Eleven brings lifelike voices to creators seeking the ultimate tools for storytelling.",
+"url": "https://beta.elevenlabs.io",
+"cat": "Audio & voice"
+},
+{
+"name": "Ellie",
+"desc": "An email writing assistant that learns from your writing style and crafts replies as if they were written by you.",
+"url": "https://tryellie.com",
+"cat": "Productivity"
+},
+{
+"name": "EmailMagic",
+"desc": "EmailMagic is the AI Email Writer that helps you write emails 10x faster.",
+"url": "https://emailmagic.ai",
+"cat": "Productivity"
+},
+{
+"name": "Endel",
+"desc": "Personalized soundscapes to help you focus, relax, and sleep.",
+"url": "https://endel.io",
+"cat": "Audio & voice"
+},
+{
+"name": "Engage AI",
+"desc": "Use AI to write insightful comments on Linkedin.",
+"url": "https://fitpod.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Fabrie",
+"desc": "Lets designers create stunning renderings from sketches.",
+"url": "https://fabrie.notion.site",
+"cat": "Design & slides"
+},
+{
+"name": "Figma",
+"desc": "Collaborative design tool with built-in AI features.",
+"url": "https://figma.com",
+"cat": "Design & slides"
+},
+{
+"name": "Finchat",
+"desc": "The ChatGPT for Finance.",
+"url": "https://finchat.io",
+"cat": "Business & careers"
+},
+{
+"name": "Fireflies",
+"desc": "Automatically record and search your meetings with AI.",
+"url": "https://fireflies.ai",
+"cat": "Productivity"
+},
+{
+"name": "Flatlogic",
+"desc": "By utilizing OpenAI's natural language processing capabilities, Flatlogic offers a special integration that creates a database schema depending on the user's app description.",
+"url": "https://flatlogic.com",
+"cat": "Code & no-code"
+},
+{
+"name": "Fliki",
+"desc": "Create videos from scripts or blog posts using realistic voices in 2 minutes.",
+"url": "https://fliki.ai",
+"cat": "Video"
+},
+{
+"name": "Flock",
+"desc": "Boost your social media presence with Flock Social. The social media bot solves time-consuming social media management tasks, and ensures effortless and effective engagement on you instagram.",
+"url": "https://flocksocial.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Forge AI",
+"desc": "The Forge AI platform is revolutionizing how people think about building AI-powered applications.",
+"url": "https://theforgeai.com",
+"cat": "Code & no-code"
+},
+{
+"name": "Frase",
+"desc": "Helps research, write, and optimize content for Google's first page.",
+"url": "https://frase.io",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Galileo AI",
+"desc": "Create delightful designs and UIs 10x faster with simple text descriptions.",
+"url": "https://usegalileo.ai",
+"cat": "Design & slides"
+},
+{
+"name": "Gamma",
+"desc": "A new medium for presenting ideas, powered by AI. Create beautiful, engaging content with none of the formatting and design work.",
+"url": "https://gamma.app",
+"cat": "Design & slides"
+},
+{
+"name": "Gemini (formerly Bard)",
+"desc": "Google's AI assistant. Ask any question and get a direct answer.",
+"url": "https://gemini.google.com",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "GetGenie",
+"desc": "By consolidating all the capabilities you need into a single WordPress application, GetGenie AI works like magic, saving you time and money on 10+ other tools.",
+"url": "https://getgennie.ai",
+"cat": "Writing"
+},
+{
+"name": "GhostWryter",
+"desc": "Ghostwryter is specially made for Google Docs. You can use it to write your SEO texts, blog posts and other marketing content.",
+"url": "https://ghostwryter.net",
+"cat": "Writing"
+},
+{
+"name": "Github",
+"desc": "With chat and terminal interfaces, support for pull requests, and early adoption of OpenAI’s GPT-4, GitHub Copilot X is our vision for the future of AI-powered software development. Integrated into every part of your workflow.",
+"url": "https://github.com",
+"cat": "Code & no-code"
+},
+{
+"name": "GitHub Copilot",
+"desc": "Trained on billions of lines of code, GitHub Copilot turns natural language prompts into coding suggestions across dozens of languages.",
+"url": "https://github.com/features./copilot",
+"cat": "Code & no-code"
+},
+{
+"name": "GitMind",
+"desc": "Boost Your Mind Mapping Speed with GitMind's AI-Powered Tool.",
+"url": "https://gitmind.com",
+"cat": "Productivity"
+},
+{
+"name": "Glasp",
+"desc": "A Chrome extension to summarize both YouTube videos and articles.",
+"url": "https://glasp.co/youtube-summary",
+"cat": "Research & learning"
+},
+{
+"name": "Glean",
+"desc": "Glean searches across all your company's apps to help you find exactly what you need and discover the things you should know.",
+"url": "https://glean.com",
+"cat": "Productivity"
+},
+{
+"name": "GoCharlie",
+"desc": "Create Images, Blogs, Ads, Website Headlines all with the click of a button.",
+"url": "https://gocharlie.ai",
+"cat": "Writing"
+},
+{
+"name": "GPTGo",
+"desc": "ChatGPT combined with Google search.",
+"url": "https://gptgo.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Grammarly",
+"desc": "Checks grammar, spelling, and punctuation and improves writing style.",
+"url": "https://grammarly.com",
+"cat": "Writing"
+},
+{
+"name": "Guidde",
+"desc": "Create how-to videos in seconds.",
+"url": "https://guidde.com",
+"cat": "Video"
+},
+{
+"name": "Hairstyle AI",
+"desc": "Use the powerful AI technology to generate different hairstyles. See which one suits you best. Works for male and female haircuts.",
+"url": "https://hairstyleai.com",
+"cat": "Images & art"
+},
+{
+"name": "Harvey",
+"desc": "An AI-powered legal advisor.",
+"url": "https://harvey.ai",
+"cat": "Business & careers"
+},
+{
+"name": "HeadshotPro",
+"desc": "Get professional headshots in minutes.",
+"url": "https://headshotpro.com",
+"cat": "Images & art"
+},
+{
+"name": "Hereafter",
+"desc": "An AI memory app that preserves your memories forever.",
+"url": "https://hereafter.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Heyday",
+"desc": "An AI powered memory assistant.",
+"url": "https://heyday.xyz",
+"cat": "Productivity"
+},
+{
+"name": "HighLevel",
+"desc": "High-level helps you manage your sales pipeline more efficiently with its cutting-edge AI technology.",
+"url": "https://gohighlevel.com",
+"cat": "Sales & support"
+},
+{
+"name": "Hints",
+"desc": "Digital organizer to manage your day-to-day activities.",
+"url": "https://hints.so",
+"cat": "Productivity"
+},
+{
+"name": "HireYay",
+"desc": "Create engaging job ads with AI and distribute to millions of job seekers in one click.",
+"url": "https://hireyay.com",
+"cat": "Business & careers"
+},
+{
+"name": "HiveMind AI",
+"desc": "HiveMind AI connects digital strategy to tactics that drive measurable business growth and profitability.",
+"url": "https://hivemindai.com",
+"cat": "Business & careers"
+},
+{
+"name": "Hiver",
+"desc": "Hiver upgrades your Gmail so you can provide quick and personalized customer service to every customer without breaking a sweat.",
+"url": "https://hiverhq.com",
+"cat": "Sales & support"
+},
+{
+"name": "Hoppy Copy",
+"desc": "Create high-converting emails quickly with AI-generated copy.",
+"url": "https://hoppycopy.co",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Hypotenuse AI",
+"desc": "Create unique copywriting and visual content using AI.",
+"url": "https://hypotenuse.ai",
+"cat": "Writing"
+},
+{
+"name": "Igenius",
+"desc": "Take control of your business data with Crystal, the AI platform.",
+"url": "https://igenius.ai",
+"cat": "Business & careers"
+},
+{
+"name": "Igniter",
+"desc": "Igniter helps you find the right AI tools and resources to get the job done faster.",
+"url": "https://igniter.ai",
+"cat": "Research & learning"
+},
+{
+"name": "Illustroke",
+"desc": "Stunning vector illustration from text prompts.",
+"url": "https://illustroke.com",
+"cat": "Images & art"
+},
+{
+"name": "Imgcreator",
+"desc": "Best AI Anime Generator and Photo Background Generator.",
+"url": "https://imgcreator.zmo.ai",
+"cat": "Images & art"
+},
+{
+"name": "IngestAI",
+"desc": "All-in-One app with ChatGPT, GPT4, Co:here, DALL-E, StabilityAI, & more.",
+"url": "https://ingestai.io",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "INK",
+"desc": "Create content with over 50 templates and a smart Chrome extension.",
+"url": "https://inkforall.com",
+"cat": "Writing"
+},
+{
+"name": "InstaChamp",
+"desc": "InstaChamp is the first Instagram-and-Facebook approved tools for business growth via messaging automation.",
+"url": "https://customers.ai/instachamp",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Invideo",
+"desc": "If you’re looking for an easy and efficient way to create professional-quality videos, InVideo is the right tool.",
+"url": "https://invideo.io",
+"cat": "Video"
+},
+{
+"name": "Jaaxy",
+"desc": "Keyword research and niche finder.",
+"url": "https://jaaxy.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Jasper",
+"desc": "Jasper AI makes it fast & easy to create content for your blog, social media, website, and more!",
+"url": "https://jasper.ai",
+"cat": "Writing"
+},
+{
+"name": "Jenni",
+"desc": "Write blogs, essays, or anything else 10x faster with Jenni.",
+"url": "https://jenni.ai",
+"cat": "Writing"
+},
+{
+"name": "KeywordSearch",
+"desc": "KeywordSearch AI boosts ROI for Google & YouTube Ads.",
+"url": "https://keywordsearch.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Kickresume",
+"desc": "Are you struggling to find the right words for your resume? Let artificial intelligence write your resume.",
+"url": "https://kickresume.com",
+"cat": "Business & careers"
+},
+{
+"name": "Koe Ai",
+"desc": "A tool that can change your voice.",
+"url": "https://koe.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Krisp",
+"desc": "Krisp’s AI technology removes background voices, noises, and echoes from all your calls, giving you peace of mind.",
+"url": "https://krisp.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Laika",
+"desc": "LAIKA makes the boring parts of writing exciting. LAIKA is a creative partner that you train to write like you (or anyone you want).",
+"url": "https://writewithlaika.com",
+"cat": "Writing"
+},
+{
+"name": "Leia Pix",
+"desc": "LeiaPix Converter is a free image processing tool that enables instant conversion of 2D images into beautiful 3D Lightfield images.",
+"url": "https://convert.leiapix.com",
+"cat": "Images & art"
+},
+{
+"name": "Leny",
+"desc": "Medical AI assistant.",
+"url": "https://leny.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "LingoSync",
+"desc": "Translate videos quickly and easily in 40+ languages.",
+"url": "https://lingosync.ai",
+"cat": "Video"
+},
+{
+"name": "LinkWhisper",
+"desc": "LinkWhisper helps you build internal links. Make it easy and seamless to build internal links and optimize SEO.",
+"url": "https://linkwhisper.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Logoai",
+"desc": "New Logo & Brand Design. Let AI-powered logo maker generate your new logo, create matching stationery, and design a brand you love.",
+"url": "https://logoai.com",
+"cat": "Design & slides"
+},
+{
+"name": "LongShot",
+"desc": "Writing assistant for accurate and optimized content writing.",
+"url": "https://longshot.ai",
+"cat": "Writing"
+},
+{
+"name": "Looka",
+"desc": "Use Looka's AI-powered platform to design a logo and build a brand you love.",
+"url": "https://looka.com",
+"cat": "Design & slides"
+},
+{
+"name": "Lovo",
+"desc": "Realistic AI voices that captivate your audience.",
+"url": "https://lovo.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Ludo",
+"desc": "The comprehensive AI platform for game creation.",
+"url": "https://ludo.ai",
+"cat": "Code & no-code"
+},
+{
+"name": "Lumen5",
+"desc": "Automatically turn blog posts into videos or transform zoom recordings into captivating clips.",
+"url": "https://lumen5.com",
+"cat": "Video"
+},
+{
+"name": "Magic Studio",
+"desc": "With their AI picture altering tools, create striking images in a matter of seconds. Without Photoshop or Illustrator, you can eliminate unwanted elements, change backdrops, or expand your images.",
+"url": "https://magicstudio.com",
+"cat": "Images & art"
+},
+{
+"name": "Magical",
+"desc": "Helps you automate repetitive tasks.",
+"url": "https://getmagical.com",
+"cat": "Productivity"
+},
+{
+"name": "Make",
+"desc": "Transform the way you work with the power of automation in one visual platform. Build and automate anything from tasks and workflows to apps and systems with ease.",
+"url": "https://make.com",
+"cat": "Productivity"
+},
+{
+"name": "Marcbot",
+"desc": "An AI assistant that lives inside Telegram.",
+"url": "https://t.me/marcbot",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "MarketingBlocks 2.0",
+"desc": "‘Human-like’ All-In-One AI Marketing Assistant. All your Landing Pages, Promo Videos, Ads, Marketing Copy, Graphics, Email Swipes, Voiceovers, Blog Post, Articles, Art & more - Done In 60 Secs By AI.",
+"url": "https://marketingblocks.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Markopolo",
+"desc": "Helps you do digital advertising on autopilot.",
+"url": "https://markopolo.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Mem",
+"desc": "AI-powered workspace that's personalized to you.",
+"url": "https://mem.ai",
+"cat": "Productivity"
+},
+{
+"name": "Midjourney",
+"desc": "Midjourney uses text to generate images of anything you can imagine.",
+"url": "https://midjourney.com",
+"cat": "Images & art"
+},
+{
+"name": "MiniGPT-4",
+"desc": "MiniGPT-4 is a newly developed language model designed to perform multimodal tasks such as image captioning, visual question answering, and more.",
+"url": "https://minigpt-4.github.io",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "MobGames",
+"desc": "A platform to use Gen AI directly inside Unity and Unreal.",
+"url": "https://mobgames.ai",
+"cat": "Code & no-code"
+},
+{
+"name": "Momentum",
+"desc": "AI tool to help administer and automate sales calls.",
+"url": "https://momentum.io",
+"cat": "Sales & support"
+},
+{
+"name": "Monica",
+"desc": "An AI-powered assistant that answers all your questions.",
+"url": "https://monica.im",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Moonbeam",
+"desc": "Moonbeam's AI helps you write better long form content in 10 minutes.",
+"url": "https://gomoonbeam.com",
+"cat": "Writing"
+},
+{
+"name": "Morise",
+"desc": "AI-powered tools for youtube growth.",
+"url": "https://morise.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Morningscore",
+"desc": "Morningscore is one of the best all-in-one SEO tool available. Easily fix your website health and optimize SEO and rankings with their gamified SEO tool.",
+"url": "https://morningscore.io",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Motion",
+"desc": "Easily build chatbots to do anything on any platform.",
+"url": "https://motion.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Moviebot",
+"desc": "Create, edit, and share AI-generated movies instantly.",
+"url": "https://moviebot.io",
+"cat": "Video"
+},
+{
+"name": "Mubert",
+"desc": "Royalty-free music ecosystem for content creators, brands & developers.",
+"url": "https://mubert.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Munch",
+"desc": "Create short clips from long-form videos to maximize social media exposure.",
+"url": "https://getmunch.com",
+"cat": "Video"
+},
+{
+"name": "MurfAI",
+"desc": "Make studio-quality voice overs in minutes. Use Murf’s lifelike AI voices for podcasts, videos and all your professional presentations.",
+"url": "https://murf.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Namelix",
+"desc": "Generate a short, brandable business name using artificial intelligence.",
+"url": "https://namefix.com",
+"cat": "Business & careers"
+},
+{
+"name": "Nando AI",
+"desc": "Create High-Converting Copy For Your Online Business In Seconds. Explore Over 60 Powerful Tools to Craft Compelling Product Descriptions, Video Scripts, Ad Concepts, Copy, Blog Posts, Social Media Content, and Much More.",
+"url": "https://nando.ai",
+"cat": "Writing"
+},
+{
+"name": "Nanonets",
+"desc": "Automates manual data entry using AI.",
+"url": "https://nanonets.com",
+"cat": "Productivity"
+},
+{
+"name": "Neurons",
+"desc": "Predicts customer responses on creative assets.",
+"url": "https://neuronsinc.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "NitroPack",
+"desc": "Website Speed Optimization.",
+"url": "https://nitropack.io",
+"cat": "Code & no-code"
+},
+{
+"name": "Notelierai",
+"desc": "AI Tool for Note-Taking & Study.",
+"url": "https://notelierai.com",
+"cat": "Research & learning"
+},
+{
+"name": "Numerous",
+"desc": "An AI-powered spreadsheet plugin for Google Sheets.",
+"url": "https://numerous.ai",
+"cat": "Productivity"
+},
+{
+"name": "OpenRead",
+"desc": "Experience the future with AI-powered interactive papers.",
+"url": "https://openread.io",
+"cat": "Research & learning"
+},
+{
+"name": "Orimon",
+"desc": "Sales AI Assistant Tool.",
+"url": "https://orimon.ai/",
+"cat": "Sales & support"
+},
+{
+"name": "Otter",
+"desc": "Get an AI meeting assistant that records audio, writes notes, automatically captures slides, and generates summaries.",
+"url": "https://otter.ai/",
+"cat": "Productivity"
+},
+{
+"name": "Oxolo",
+"desc": "AI video generator creates engaging marketing videos in minutes!",
+"url": "https://oxolo.com",
+"cat": "Video"
+},
+{
+"name": "Papercup",
+"desc": "Automate dubbing with AI in multiple languages.",
+"url": "https://papercup.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Perplexity",
+"desc": "An AI answer engine that searches the web and cites its sources.",
+"url": "https://perplexity.ai",
+"cat": "Research & learning"
+},
+{
+"name": "Photo AI",
+"desc": "The first AI photographer.",
+"url": "https://photoai.io",
+"cat": "Images & art"
+},
+{
+"name": "Picasso IA",
+"desc": "Let you create amazing artwork using AI.",
+"url": "https://picassoia.com",
+"cat": "Images & art"
+},
+{
+"name": "Pictory",
+"desc": "Generate short, brand-focused, and easily shareable videos from your lengthy content automatically. Effortless, economical and no technical expertise or software installation needed.",
+"url": "https://pictory.ai",
+"cat": "Video"
+},
+{
+"name": "Piggy",
+"desc": "Create visual stories and mini sites with AI.",
+"url": "https://piggy.to",
+"cat": "Design & slides"
+},
+{
+"name": "PlayHT",
+"desc": "Generate realistic Text to Speech (TTS) audio using our online AI Voice Generator and the best synthetic voices.",
+"url": "https://play.ht",
+"cat": "Audio & voice"
+},
+{
+"name": "PlaylistAI",
+"desc": "Create playlists from AI prompts, images, videos, and your most-listened-to music.",
+"url": "https://playlistai.app",
+"cat": "Audio & voice"
+},
+{
+"name": "Postaga",
+"desc": "Send Cold Email Easier Than Ever Before.",
+"url": "https://postaga.com",
+"cat": "Sales & support"
+},
+{
+"name": "Postwise",
+"desc": "Craft engaging posts, schedule effortlessly and watch your followers grow on Twitter.",
+"url": "https://postwise.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Prodigy",
+"desc": "Prodigy uses the latest AI to build tools that help software engineers build better careers.",
+"url": "https://prodi.gg",
+"cat": "Code & no-code"
+},
+{
+"name": "Profile Pic Maker",
+"desc": "Upload your photo to create a professional-looking profile picture and a matching background cover.",
+"url": "https://pfpmaker.com",
+"cat": "Images & art"
+},
+{
+"name": "Promptden",
+"desc": "Online community for AI prompting enthusiasts to connect, collaborate, and share ideas",
+"url": "https://promptden.com",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "PromptPal",
+"desc": "Helps you discover the best AI prompts.",
+"url": "https://www.promptpal.net",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "ProWritingAid",
+"desc": "A grammar checker, style editor, and writing mentor.",
+"url": "https://prowritingaid.com",
+"cat": "Writing"
+},
+{
+"name": "Publer",
+"desc": "Tool to create, schedule or analyze all social posts on one platform.",
+"url": "https://publer.io",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Quest",
+"desc": "Lets you build web applications faster.",
+"url": "https://quest.ai",
+"cat": "Code & no-code"
+},
+{
+"name": "QuickChat",
+"desc": "Technology to build AI Assistants that talk like a Human.",
+"url": "https://quickchat.ai",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "QuillBot",
+"desc": "Quillbot will rewrite your text. Start by writing or pasting something and Quillbot will paraphrase it instantly.",
+"url": "https://quillbot.com",
+"cat": "Writing"
+},
+{
+"name": "Quinvio AI",
+"desc": "Create video presentations using AI.",
+"url": "https://www.quinv.io/ai",
+"cat": "Video"
+},
+{
+"name": "Quizgecko",
+"desc": "Make a unique quiz from any text or URL, using AI.",
+"url": "https://quizgecko.com/",
+"cat": "Research & learning"
+},
+{
+"name": "Quotify",
+"desc": "Extract meaningful quotes from books and articles.",
+"url": "https://quotifymyworld.netlify.app",
+"cat": "Research & learning"
+},
+{
+"name": "Reetail",
+"desc": "AI Tool to Create an Online Store.",
+"url": "https://reetail.store",
+"cat": "Code & no-code"
+},
+{
+"name": "Reface",
+"desc": "Create videos with your face. Swap your face and animate it.",
+"url": "https://hey.reface.ai",
+"cat": "Video"
+},
+{
+"name": "ReimagineHome",
+"desc": "Generative AI to redesign any room in seconds.",
+"url": "https://reimginehome.ai",
+"cat": "Images & art"
+},
+{
+"name": "Removebg",
+"desc": "Remove Image Background 100% Automatically.",
+"url": "https://remove.bg",
+"cat": "Images & art"
+},
+{
+"name": "Rephrase",
+"desc": "Use it to convert your text into highly engaging videos in minutes.",
+"url": "https://rephrase.ai",
+"cat": "Video"
+},
+{
+"name": "Replit",
+"desc": "Write & run code in 50+ languages with Replit's Ghostwriter AI feature.",
+"url": "https://replit.com",
+"cat": "Code & no-code"
+},
+{
+"name": "Repurpose",
+"desc": "Repurposing and distribution platform for video and audio creators.",
+"url": "https://repurpose.io",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Resemble",
+"desc": "Clone your voice to create human–like voice overs in seconds.",
+"url": "https://resemble.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "RestorePhotos",
+"desc": "Have old and blurry face photos? Let our AI restore them.",
+"url": "https://restorephotos.io",
+"cat": "Images & art"
+},
+{
+"name": "Resume Worded",
+"desc": "Improve your resume and LinkedIn profile with tailored feedback from AI. Designed by top recruiters.",
+"url": "https://resumeworded.com",
+"cat": "Business & careers"
+},
+{
+"name": "Rewind",
+"desc": "A search engine can travel through time.",
+"url": "https://rewind.ai",
+"cat": "Productivity"
+},
+{
+"name": "Rezi",
+"desc": "Revolutionize Job Search with AI-Powered Resume Writing and Editing.",
+"url": "https://rezi.ai",
+"cat": "Business & careers"
+},
+{
+"name": "Riffusion",
+"desc": "Create music from text with styles, instruments, modifiers and genres.",
+"url": "https://riffusion.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Riverside",
+"desc": "Record a radio-like podcast and let your listeners call in.",
+"url": "https://riverside.fm",
+"cat": "Audio & voice"
+},
+{
+"name": "Roam Around",
+"desc": "Plan your trips through an AI travel planner.",
+"url": "https://roamaround.io",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Roblox",
+"desc": "With simple words, you can generate new materials and structures in Roblox.",
+"url": "https://corp.roblox.com",
+"cat": "Code & no-code"
+},
+{
+"name": "RoomGPT",
+"desc": "Helps you redesign your room with just a click of a button.",
+"url": "https://roomgpt.io",
+"cat": "Images & art"
+},
+{
+"name": "Rose AI",
+"desc": "A research tool that can conduct research on your behalf.",
+"url": "https://rose.ai",
+"cat": "Research & learning"
+},
+{
+"name": "Runway",
+"desc": "With 30+ AI Magic Tools, real-time video editing, collaboration, and more, Runway is your next-generation content creation suite.",
+"url": "https://runwayml.com",
+"cat": "Video"
+},
+{
+"name": "Rytr",
+"desc": "A better, faster way to write profile bios, Facebook ads and landing page copies.",
+"url": "https://rytr.me",
+"cat": "Writing"
+},
+{
+"name": "Scalenut",
+"desc": "A super platform to simplify your SEO content stack. Build topical authority with content strategies & keyword clusters, powered by AI.",
+"url": "https://scalenut.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Scispace",
+"desc": "Your AI Copilot to decode any research paper.",
+"url": "https://typeset.io",
+"cat": "Research & learning"
+},
+{
+"name": "Scite_",
+"desc": "A Chrome extension that can easily track citations on the web.",
+"url": "https://scite.ai",
+"cat": "Research & learning"
+},
+{
+"name": "Scribe",
+"desc": "An AI that turns your how-to videos into detailed process documentation.",
+"url": "https://scribehow.com",
+"cat": "Productivity"
+},
+{
+"name": "Secta Labs",
+"desc": "Secta’s AI Algorithm takes 20-25 of your favorite selfies and generates hundreds of professional headshots in minutes.",
+"url": "https://secta.ai",
+"cat": "Images & art"
+},
+{
+"name": "Semrush",
+"desc": "Utilize internet marketing to achieve quantifiable outcomes. Utilize a single tool to perform SEO, content marketing, competition analysis, PPC, and social media marketing.",
+"url": "https://semrush.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "SEO AI",
+"desc": "A must-have tool for analyzing semantic keywords and optimizing content for search engines.",
+"url": "https://seo.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Sheet+",
+"desc": "A tool that can generate Excel formulas for all your use cases.",
+"url": "https://sheetplus.ai",
+"cat": "Productivity"
+},
+{
+"name": "Shuffll",
+"desc": "AI-powered video production platform for fast, personalized content creation.",
+"url": "https://shuffll.com",
+"cat": "Video"
+},
+{
+"name": "Sidekick AI",
+"desc": "Helps you to schedule your meetings.",
+"url": "https://sidekickai.co",
+"cat": "Productivity"
+},
+{
+"name": "Simplified",
+"desc": "Unleash the power of AI to execute all marketing activities including copywriting and video editing.",
+"url": "https://simplified.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Sincode",
+"desc": "SinCode humanize your AI written content so you don’t get negative ratings from Google. SinCode will help you boost your SEO and all types of written content.",
+"url": "https://sincode.ai",
+"cat": "Writing"
+},
+{
+"name": "Slides AI",
+"desc": "Let the AI write the outline and presentation content for you. With Slides AI, you can easily create professional, engaging slides from any text in no time.",
+"url": "https://slidesai.io",
+"cat": "Design & slides"
+},
+{
+"name": "SnackPrompt",
+"desc": "SnackPrompt is a platform that combines the features of Reddit and Product Hunt to bring you the best prompts.",
+"url": "https://snackprompt.com",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Snov",
+"desc": "Snov.io is the ultimate all-in-one outreach and lead generation tool, helping you streamline your sales and marketing efforts.",
+"url": "https://snov.io",
+"cat": "Sales & support"
+},
+{
+"name": "Soundful",
+"desc": "Leverage the power of AI to generate royalty free background music at the click of a button for your videos, streams, podcasts and much more.",
+"url": "https://soundful.com",
+"cat": "Audio & voice"
+},
+{
+"name": "Speak",
+"desc": "An AI language tutor to learn a new language without needing a live tutor.",
+"url": "https://speak.com",
+"cat": "Research & learning"
+},
+{
+"name": "Spellbook",
+"desc": "Spellbook uses GPT-3 to review and suggest language for your contracts, right in Microsoft Word.",
+"url": "https://spellbook.legal",
+"cat": "Business & careers"
+},
+{
+"name": "Stability",
+"desc": "Deep learning text-to-image model.",
+"url": "https://stability.ai",
+"cat": "Images & art"
+},
+{
+"name": "Steno",
+"desc": "Your favourite podcasts, fully transcribed. Discover, reference, and read along as you listen.",
+"url": "https://steno.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "Stockimg",
+"desc": "Design the best stock images with a prompt in seconds.",
+"url": "https://stockimg.ai",
+"cat": "Images & art"
+},
+{
+"name": "Storyd",
+"desc": "Create data presentations in seconds.",
+"url": "https://storyd.ai",
+"cat": "Design & slides"
+},
+{
+"name": "Study AI",
+"desc": "An AI-powered homework helper.",
+"url": "https://study.ai",
+"cat": "Research & learning"
+},
+{
+"name": "Stylized",
+"desc": "Upload a raw picture of a product from your phone and Stylized will generate a professional product photo.",
+"url": "https://stylized.ai",
+"cat": "Images & art"
+},
+{
+"name": "Supercreator",
+"desc": "Create short form videos 10x faster using artificial intelligence.",
+"url": "https://supercreator.ai",
+"cat": "Video"
+},
+{
+"name": "Superflows",
+"desc": "AI email assistant that helps you get through your inbox faster.",
+"url": "https://superflows.ai",
+"cat": "Productivity"
+},
+{
+"name": "Supermeme",
+"desc": "Turn text into memes using AI.",
+"url": "https://app.supermeme.ai",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Supernormal",
+"desc": "Supernormal helps you create amazing meeting notes without lifting a finger.",
+"url": "https://supernormal.com",
+"cat": "Productivity"
+},
+{
+"name": "Surfer",
+"desc": "SurferSEO is one of the absolute best SEO tools that will help write amazing SEO-optimized content.",
+"url": "https://surferseo.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "SwagAI",
+"desc": "Generates ideas to design your company swag/promotional merchandise.",
+"url": "https://swag-ai.com",
+"cat": "Design & slides"
+},
+{
+"name": "Synthesia",
+"desc": "Create high-quality videos in 120 languages.",
+"url": "https://synthesia.io",
+"cat": "Video"
+},
+{
+"name": "Synthesys",
+"desc": "Synthesys develops algorithms for text-to-voiceover and videos for commercial use.",
+"url": "https://synthesys.io",
+"cat": "Video"
+},
+{
+"name": "Systeme",
+"desc": "All-In-One Marketing Platform.",
+"url": "https://system.io",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Taplio",
+"desc": "Grow your personal brand on LinkedIn.",
+"url": "https://taplio.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "Taskade",
+"desc": "AI Second Brain for Your Team.",
+"url": "https://taskade.com",
+"cat": "Productivity"
+},
+{
+"name": "Tavus",
+"desc": "Tavus takes what you record & automatically transform it into countless AI-generated videos, customized with unique voice variables to each customer.",
+"url": "https://tavus.io",
+"cat": "Video"
+},
+{
+"name": "Texta",
+"desc": "AI writing assistant: Create perfect blogposts with SEO-optimized text in minutes with Texta.",
+"url": "https://texta.ai",
+"cat": "Writing"
+},
+{
+"name": "TimelyAI",
+"desc": "Next-Gen OS for time: based businesses.",
+"url": "https://timelyai.com",
+"cat": "Productivity"
+},
+{
+"name": "Tinq",
+"desc": "A set of easy-to-use & cutting-edge NLP APIs. Popular APIs: Text Generation - Rewriter/Paraphraser Summarizer Integrate text analysis that is quick and trong into your apps.",
+"url": "https://tinq.ai",
+"cat": "Code & no-code"
+},
+{
+"name": "Tome",
+"desc": "Meet Tome, your AI storytelling partner.",
+"url": "https://beta.tome.app",
+"cat": "Design & slides"
+},
+{
+"name": "Tribescaler",
+"desc": "Now, you can ideate and make the most amazing Twitter hook in seconds. For the first time ever, a tool that uses an AI algorithm for generating irrestistable thread hooks.",
+"url": "https://tribescaler.com",
+"cat": "Marketing & SEO"
+},
+{
+"name": "TutorAI",
+"desc": "Learn anything using this AI tutor.",
+"url": "https://tutorai.me",
+"cat": "Research & learning"
+},
+{
+"name": "Typli",
+"desc": "The most intuitive A.I Content tool which combines AI Writing and an SEO Assistant.",
+"url": "https://typli.ai",
+"cat": "Writing"
+},
+{
+"name": "Uizard",
+"desc": "Design stunning web apps, wireframes and prototypes in minutes.",
+"url": "https://uizard.io",
+"cat": "Design & slides"
+},
+{
+"name": "Uncody",
+"desc": "Uncody is a new tool for building professional landing pages in seconds.",
+"url": "https://uncody.com",
+"cat": "Code & no-code"
+},
+{
+"name": "Vana",
+"desc": "Vana is a generative art studio that can create self-portraits of you in infinite styles.",
+"url": "https://portrait.vana.com",
+"cat": "Images & art"
+},
+{
+"name": "Vidyo",
+"desc": "Make short videos from long ones instantly.",
+"url": "https://vidyo.ai",
+"cat": "Video"
+},
+{
+"name": "Vondy",
+"desc": "AI creativity assistant.",
+"url": "https://vondy.com",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Vowel",
+"desc": "Vowel is the tool for teams to host, summarize, search, and share video meetings — no add-ons required.",
+"url": "https://vowel.com",
+"cat": "Productivity"
+},
+{
+"name": "Voxwave",
+"desc": "AI-personalized lead gen. Puts your voice into your emails. Works with any mailer.",
+"url": "https://voxwaveai.com",
+"cat": "Sales & support"
+},
+{
+"name": "Waitroom",
+"desc": "Waitroom is a revolutionary video meeting tool for remote teams. With our modern tech and innovative approach, we're here to transform the broken culture of eetings.",
+"url": "https://waitroom.com",
+"cat": "Productivity"
+},
+{
+"name": "Wand",
+"desc": "Self-service no code AI platform to generate AI with no friction.",
+"url": "https://wand.ai",
+"cat": "Code & no-code"
+},
+{
+"name": "Watermelon",
+"desc": "Create GPT-4 chatbots, streamlines customization without coding.",
+"url": "https://watermelon.co",
+"cat": "Chatbots & assistants"
+},
+{
+"name": "Weaviate",
+"desc": "It is an open-source vector database.",
+"url": "https://weaviate.io",
+"cat": "Code & no-code"
+},
+{
+"name": "Web Copilot",
+"desc": "Write your Notion pages with AI. Speed up your writing process and focus on what matters.",
+"url": "https://webcopilot.co",
+"cat": "Writing"
+},
+{
+"name": "Whisper Memos",
+"desc": "Whisper Memos uses the latest AI technology to turn your voice memos into accurate transcripts.",
+"url": "https://whispermemos.com",
+"cat": "Productivity"
+},
+{
+"name": "Windsor",
+"desc": "Record one video and use Windsor's AI platform to send millions of personalized videos to your customers.",
+"url": "https://windsor.io",
+"cat": "Sales & support"
+},
+{
+"name": "WolframAlpha",
+"desc": "Compute expert-level answers using Wolfram’s breakthrough algorithms, knowledge base and AI technology.",
+"url": "https://wolframalpha.com",
+"cat": "Research & learning"
+},
+{
+"name": "WondercraftAI",
+"desc": "Wondercraft AI is a revolutionary tool that can turn written content into engaging, studio-quality podcasts in seconds.",
+"url": "https://wondercraft.ai",
+"cat": "Audio & voice"
+},
+{
+"name": "WordAI",
+"desc": "WordAi uses advanced machine learning models to provide high quality rewriting that is indistinguishable from human content.",
+"url": "https://wordai.com",
+"cat": "Writing"
+},
+{
+"name": "Wordtune",
+"desc": "Wordtune rewords your thoughts but in clear, compelling and authentic writing.",
+"url": "https://wordtune.com",
+"cat": "Writing"
+},
+{
+"name": "Writesonic",
+"desc": "Whether you need to cut down on your words, elaborate further or simply rephrase a sentence, Writely can help!",
+"url": "https://writesonic.com.chat",
+"cat": "Writing"
+},
+{
+"name": "Yarnit",
+"desc": "Reduce time, cost, and complexity of digital content creation.",
+"url": "https://yarnit.app/",
+"cat": "Writing"
+},
+{
+"name": "Yippity",
+"desc": "Convert Any Text or Any Website Into A Quiz Automatically.",
+"url": "https://yippity.io",
+"cat": "Research & learning"
+},
+{
+"name": "Zapier",
+"desc": "Create everything to Automation.",
+"url": "https://zapier.com",
+"cat": "Productivity"
+},
+{
+"name": "Zopto",
+"desc": "Zopto is the premier LinkedIn automation tool that helps you scale your sales and outreach efforts.",
+"url": "https://zopto.com",
+"cat": "Sales & support"
+}
+]

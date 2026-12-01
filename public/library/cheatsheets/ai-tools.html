@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A cheat sheet of 296 AI tools for writing, images, video, audio, marketing and more, sorted into 12 categories.">
+<title>AI Tools Cheat Sheet | Motion View Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox='0%200%2030%2030'%20xmlns='http://www.w3.org/2000/svg'%3E%3Crect%20x='1.5'%20y='1.5'%20width='27'%20height='27'%20rx='5'%20fill='%230F2240'/%3E%3Crect%20x='12'%20y='12'%20width='6'%20height='6'%20rx='1.5'%20fill='%23F5A623'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/shell.css?v=1">
+<style>
+.back{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;margin-bottom:22px;color:var(--muted)}
+.back:hover{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);border-radius:6px;background:var(--card);padding:8px 12px;font:700 14px/1 var(--font);color:var(--ink);cursor:pointer;transition:transform .1s,box-shadow .1s}
+@media (max-width:560px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 8px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{flex:none}}
+.chip:hover{transform:translate(-1px,-1px);box-shadow:var(--hard-sm)}
+.chip b{font-size:12px;background:var(--cream);border-radius:4px;padding:3px 6px}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chip[aria-pressed="true"] b{background:var(--accent);color:var(--ink)}
+.meta{margin:22px 0 14px;font-weight:700;font-size:14px;color:var(--muted)}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:18px}
+.tool{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1.5px solid var(--ink);border-radius:6px;box-shadow:var(--hard-sm);padding:16px}
+.th{display:flex;align-items:center;gap:12px}
+.av{width:40px;height:40px;flex:none;display:grid;place-items:center;border-radius:6px;border:1.5px solid var(--ink);font-weight:800;font-size:17px}
+.tn{min-width:0}
+.tn h3{font-weight:800;font-size:16.5px;line-height:1.2;overflow-wrap:anywhere}
+.tn span{font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink)}
+.tool p{font-size:14.5px;color:var(--muted);flex:1}
+.visit{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);border-radius:6px;padding:8px 12px;font-weight:700;font-size:14px;transition:transform .1s,box-shadow .1s}
+.visit:hover{transform:translate(-1px,-1px);box-shadow:var(--hard-sm);background:var(--accent-soft)}
+.visit small{font-weight:600;color:var(--muted);font-size:12.5px}
+.note{margin-top:34px;font-size:13.5px;color:var(--muted)}
+mark{background:var(--accent-soft);color:inherit;padding:0 2px;border-radius:2px}
+</style>
+</head>
+<body>
+<aside class="side" id="side" aria-label="Main menu">
+  <div class="side-top"><a class="brand" href="/library/" aria-label="Motion View home"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="1.5" width="27" height="27" rx="5" fill="#1B3257" stroke="#2E4A75"/><rect x="7" y="7" width="16" height="16" rx="3" fill="none" stroke="#8FB2E6" stroke-width="1.5"/><rect x="12" y="12" width="6" height="6" rx="1.5" fill="#F5A623"/></svg></a><button class="side-x" id="side-x" type="button" aria-label="Close menu">✕</button></div>
+  <nav class="side-nav">
+    <a class="si" href="/library/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8.5 3v18M12 8h4.5"/></svg>Library</a>
+    <a class="si" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9-1.9 5.6-1.9-5.6-5.6-1.9 5.6-1.9z"/></svg>Prompt library</a>
+    <a class="si" href="/skills/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2.5 4.5 14h6.8l-1 7.5 8.7-11.5h-6.8z"/></svg>Skills<span class="soon">Soon</span></a>
+    <a class="si" href="/ai-tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><path d="M17 13.5v7M13.5 17h7"/></svg>AI Tools<span class="soon">Soon</span></a>
+    <p class="side-h">Your library</p>
+    <a class="si" href="/library/#continue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-3.6-5.5 3.6z"/></svg>Continue reading</a>
+    <a class="si" href="/#favs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>Saved prompts</a>
+  </nav>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+<div class="main">
+  <div class="topbar">
+    <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="brand-m" href="/library/" aria-label="Motion View home"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1.5" y="1.5" width="27" height="27" rx="5" fill="#0F2240"/><rect x="7" y="7" width="16" height="16" rx="3" fill="none" stroke="#8FB2E6" stroke-width="1.5"/><rect x="12" y="12" width="6" height="6" rx="1.5" fill="#F5A623"/></svg></a>
+    <form class="tsearch" id="tsearch" action="/" method="get" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label for="q" style="position:absolute;left:-9999px">Search</label>
+      <input id="q" name="q" type="search" placeholder='Search AI tools, like &quot;video&quot;' autocomplete="off">
+      <kbd>/</kbd>
+    </form>
+  </div>
+  <main class="content">
+    <a class="back" href="/library/">‹ Library</a>
+    <p class="eyebrow">Cheat sheet</p>
+    <h1 class="page-h">AI Tools Cheat Sheet</h1>
+    <p class="page-sub">296 AI tools in 12 categories, from writing and images to video, voice and automation. Pick a category or search, then open the tool's website.</p>
+    <hr class="rule">
+    <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    <p class="meta" id="meta" aria-live="polite"></p>
+    <div class="tools" id="tools"></div>
+    <p class="note">Tools and links are from a public list. Features and prices change, so check each website before you sign up.</p>
+  </main>
+</div>
+<script src="/assets/shell.js?v=2"></script>
+<script>
+(function () {
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  const COLORS = ["#FDEBC8","#DCE8FA","#E3F3E8","#F6E1EC","#EDE6FA","#FFF3C4"];
+  const host = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  const q = document.getElementById("q"), list = document.getElementById("tools"), meta = document.getElementById("meta"), chips = document.getElementById("chips");
+  let tools = [], cat = "All", query = "";
+  const hl = s => {
+    let out = esc(s);
+    if (!query) return out;
+    query.split(/\s+/).filter(Boolean).forEach(w => { out = out.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); });
+    return out;
+  };
+  function renderChips() {
+    const counts = {}; tools.forEach(t => counts[t.cat] = (counts[t.cat] || 0) + 1);
+    const cats = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+    chips.innerHTML = [["All", tools.length], ...cats.map(c => [c, counts[c]])].map(([c, n]) =>
+      `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}">${esc(c)} <b>${n}</b></button>`).join("");
+  }
+  function render() {
+    const words = query.split(/\s+/).filter(Boolean);
+    const shown = tools.filter(t => (cat === "All" || t.cat === cat) && words.every(w => (t.name + " " + t.desc + " " + t.cat).toLowerCase().includes(w)));
+    meta.textContent = `Showing ${shown.length} of ${tools.length} tools` + (cat !== "All" ? ` in ${cat}` : "") + (query ? ` matching "${q.value.trim()}"` : "");
+    if (!shown.length) { list.innerHTML = '<div class="empty"><h3>No tools match</h3><p>Try another word or pick "All".</p></div>'; return; }
+    list.innerHTML = shown.map((t, i) => `
+      <article class="tool">
+        <div class="th"><span class="av" style="background:${COLORS[t.name.charCodeAt(0) % COLORS.length]}">${esc(t.name.replace(/[^A-Za-z0-9]/g, "").charAt(0).toUpperCase())}</span>
+          <div class="tn"><h3>${hl(t.name)}</h3><span>${esc(t.cat)}</span></div></div>
+        <p>${hl(t.desc)}</p>
+        <a class="visit" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer nofollow">Visit <small>${esc(host(t.url))}</small> ↗</a>
+      </article>`).join("");
+  }
+  chips.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    cat = b.dataset.cat;
+    chips.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b));
+    render();
+  });
+  q.addEventListener("input", () => { query = q.value.trim().toLowerCase(); render(); });
+  document.getElementById("tsearch").addEventListener("submit", e => e.preventDefault());
+  fetch("/library/cheatsheets/ai-tools.json")
+    .then(r => r.json())
+    .then(d => { tools = d; renderChips(); render(); })
+    .catch(() => { list.innerHTML = '<div class="empty"><h3>The cheat sheet could not load</h3><p>Please refresh the page.</p></div>'; });
+})();
+</script>
+</body>
+</html>

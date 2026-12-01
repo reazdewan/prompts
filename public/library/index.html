@@ -44,14 +44,21 @@
     <div class="tabs" role="group" aria-label="Sort books">
       <button class="tab" type="button" data-sort="all" aria-pressed="true"><span class="dot"></span><span><b>Browse</b><small>Everything</small></span></button>
       <button class="tab" type="button" data-sort="latest" aria-pressed="false"><span class="dot"></span><span><b>Latest</b><small>Freshly added</small></span></button>
+      <button class="tab" type="button" data-sort="sheets" aria-pressed="false"><span class="dot"></span><span><b>Cheat sheets</b><small>Quick reference</small></span></button>
     </div>
     <hr class="rule">
     <section id="continue" hidden>
       <h2 class="sec-h" style="margin-top:0">Continue reading</h2>
       <div class="cont" id="cont"></div>
     </section>
-    <h2 class="sec-h" id="shelf-h">All books</h2>
-    <div class="shelf" id="shelf" aria-live="polite"></div>
+    <section id="cheatsheets" hidden>
+      <h2 class="sec-h" id="cs-h">Cheat sheets</h2>
+      <div class="shelf" id="cs"></div>
+    </section>
+    <section id="books">
+      <h2 class="sec-h" id="shelf-h">All books</h2>
+      <div class="shelf" id="shelf" aria-live="polite"></div>
+    </section>
   </main>
 </div>
 <script src="/assets/shell.js?v=2"></script>
@@ -59,7 +66,7 @@
 (function () {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
   const shelf = document.getElementById("shelf"), q = document.getElementById("q");
-  let books = [], sort = "all", query = "";
+  let books = [], sheets = [], sort = "all", query = "";
   let reading = {};
   try { reading = JSON.parse(localStorage.getItem("mv-reading") || "{}"); } catch (e) {}
   const url = b => "/library/read.html?book=" + encodeURIComponent(b.slug);
@@ -83,6 +90,8 @@
   }
   function renderShelf() {
     let list = books.filter(matches);
+    renderSheets();
+    document.getElementById("books").hidden = sort === "sheets";
     if (sort === "latest") list = list.slice().sort((a, z) => String(z.added || "").localeCompare(String(a.added || "")));
     document.getElementById("shelf-h").textContent = query ? `Books matching "${q.value.trim()}"` : sort === "latest" ? "Freshly added" : "All books";
     if (!books.length) { shelf.innerHTML = '<div class="empty"><h3>New books are coming soon</h3><p>The first guides are being added to the Library.</p></div>'; return; }
@@ -95,6 +104,19 @@
         ${b.description ? `<p>${esc(b.description)}</p>` : ""}
       </a>`).join("");
   }
+  function renderSheets() {
+    const list = sheets.filter(matches);
+    const sec = document.getElementById("cheatsheets");
+    sec.hidden = !list.length && sort !== "sheets";
+    document.getElementById("cs-h").textContent = query ? `Cheat sheets matching "${q.value.trim()}"` : "Cheat sheets";
+    document.getElementById("cs").innerHTML = list.length ? list.map(c => `
+      <a class="bk" href="${esc(c.url)}">
+        <span class="cov">${cover(c)}</span>
+        <span class="tg">${esc(c.tag || "Cheat sheet")}</span>
+        <h3>${esc(c.title)}</h3>
+        ${c.description ? `<p>${esc(c.description)}</p>` : ""}
+      </a>`).join("") : '<div class="empty"><h3>No cheat sheets match</h3><p>Try another word.</p></div>';
+  }
   document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
     sort = t.dataset.sort;
     document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-pressed", x === t));
@@ -102,12 +124,14 @@
   }));
   q.addEventListener("input", () => { query = q.value.trim().toLowerCase(); renderShelf(); });
   document.getElementById("tsearch").addEventListener("submit", e => {
-    if (books.some(matches) && query) e.preventDefault();
+    if ((books.some(matches) || sheets.some(matches)) && query) e.preventDefault();
   });
 
-  fetch("/library/books.json", {cache: "no-store"})
-    .then(r => r.json())
-    .then(list => { books = list; renderContinue(); renderShelf(); if (location.hash === "#continue") document.getElementById("continue").scrollIntoView(); })
+  Promise.all([
+    fetch("/library/books.json", {cache: "no-store"}).then(r => r.json()),
+    fetch("/library/cheatsheets.json", {cache: "no-store"}).then(r => r.json()).catch(() => [])
+  ])
+    .then(([list, cs]) => { books = list; sheets = cs; renderContinue(); renderShelf(); if (location.hash === "#continue") document.getElementById("continue").scrollIntoView(); })
     .catch(() => { shelf.innerHTML = '<div class="empty"><h3>The Library could not load</h3><p>Please refresh the page.</p></div>'; });
 })();
 </script>
